@@ -1,0 +1,8 @@
+<!-- X32 logo lockup (icon + wordmark). Text uses currentColor so it
+     adapts automatically to light/dark mode via CSS color inheritance;
+     the icon badge is self-contained and works on either background. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 32" height="32">
+  <rect width="32" height="32" rx="7" fill="#565FDE"/>
+  <path d="M9 9 L23 23 M23 9 L9 23" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+  <text x="42" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="currentColor">X32</text>
+</svg>

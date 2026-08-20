@@ -1,0 +1,62 @@
+@source "../node_modules/@cloudflare/kumo/dist/**/*.{js,jsx,ts,tsx}";
+@import "@cloudflare/kumo/styles/tailwind";
+@import "tailwindcss";
+
+/*
+ * X32 brand tokens.
+ * These are the single source of truth for X32's brand color -- change the
+ * three values below to retheme the whole app. They're mapped onto the
+ * underlying Kumo design system tokens (--color-kumo-brand and friends) so
+ * every component that already uses Kumo's brand color picks them up
+ * automatically, in both light and dark mode.
+ *
+ * Brand: deep indigo primary + graphite neutrals (Linear/Notion-style
+ * dark professional look), finalized 2026-08.
+ */
+@layer base {
+  :root, [data-theme="kumo"] {
+    --x32-color-primary: oklch(0.55 0.19 275);
+    --x32-color-primary-hover: oklch(0.46 0.20 275);
+    --x32-color-secondary: oklch(21% 0.008 270);
+    --x32-color-accent: oklch(0.78 0.12 275);
+
+    --color-kumo-brand: var(--x32-color-primary);
+    --color-kumo-brand-hover: var(--x32-color-primary-hover);
+    --text-color-kumo-brand: var(--x32-color-accent);
+  }
+
+  :root[data-mode="dark"], [data-mode="dark"]:not([data-theme]), [data-mode="dark"] [data-theme="kumo"], [data-theme="kumo"][data-mode="dark"], [data-theme="kumo"] [data-mode="dark"] {
+    --x32-color-primary: oklch(0.55 0.19 275);
+    --x32-color-primary-hover: oklch(0.46 0.20 275);
+    --x32-color-secondary: oklch(97% 0.003 270);
+    --x32-color-accent: oklch(0.78 0.12 275);
+
+    --color-kumo-brand: var(--x32-color-primary);
+    --color-kumo-brand-hover: var(--x32-color-primary-hover);
+    --text-color-kumo-brand: var(--x32-color-accent);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+/* TipTap list styles */
+.ProseMirror ul {
+  list-style-type: disc;
+  padding-left: 1.5em;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+.ProseMirror ol {
+  list-style-type: decimal;
+  padding-left: 1.5em;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+.ProseMirror li {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
